@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def jacobi(A, b_T, XO_T, TOL, N):
+def jacobi(A, b_T, XO_T = np.zeros((len(A), 1)), TOL, N):
     k = 1
     n = len(A)
 
